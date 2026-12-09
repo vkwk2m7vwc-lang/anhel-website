@@ -92,8 +92,14 @@ jobs:
             --build-arg GIT_SHA="${IMAGE_TAG}" \
             --tag "${IMAGE}" \
             --tag "${LATEST}" \
-            --push \
+            --provenance=false \
+            --sbom=false \
+            --output type=registry,oci-mediatypes=false \
             .
+          # Yandex Container Registry принимает только манифест Docker v2.2.
+          # Новые buildx (0.39+) по умолчанию пушат OCI-индекс с attestation —
+          # реестр отвечает «Cannot read manifest data». Поэтому отключаем
+          # provenance/SBOM и OCI media types.
           echo "IMAGE=${IMAGE}" >> $GITHUB_ENV
 
       - name: Deploy new revision
