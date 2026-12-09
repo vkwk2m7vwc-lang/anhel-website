@@ -2,6 +2,17 @@ import { HeroShell } from "@/components/hero/HeroShell";
 import { HeroBgCarousel } from "@/components/hero/HeroBgCarousel";
 import { ProductsShowcase } from "@/components/home/ProductsShowcase";
 import { AboutSection } from "@/components/home/AboutSection";
+import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
+
+/** Свой canonical и hreflang главной (title/description — из layout). */
+export function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Metadata {
+  return { alternates: pageAlternates(locale, "/") };
+}
 
 /**
  * Home page.

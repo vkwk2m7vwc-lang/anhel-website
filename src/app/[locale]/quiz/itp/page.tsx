@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from 'next';
 import type { CSSProperties } from 'react';
 import { getTranslations } from 'next-intl/server';
@@ -13,6 +14,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale: params.locale, namespace: 'quiz.itp' });
   return {
+    alternates: pageAlternates(params.locale, "/quiz/itp"),
     title: t('meta_title'),
     description: t('meta_description'),
   };

@@ -87,7 +87,7 @@ jobs:
           LATEST="cr.yandex/${REGISTRY_ID}/anhel-website:latest"
           docker buildx build \
             --platform linux/amd64 \
-            --build-arg NEXT_PUBLIC_SITE_URL="https://anhelspb.com" \
+            --build-arg NEXT_PUBLIC_SITE_URL="https://www.anhelspb.com" \
             --build-arg NEXT_PUBLIC_GA_ID="${{ vars.NEXT_PUBLIC_GA_ID }}" \
             --build-arg GIT_SHA="${IMAGE_TAG}" \
             --tag "${IMAGE}" \
@@ -116,19 +116,38 @@ jobs:
             --environment "RESEND_API_KEY=${RESEND_API_KEY}" \
             --environment "QUIZ_RECIPIENT_EMAIL=info@anhelspb.com" \
             --environment "QUIZ_BCC_EMAIL=anurin7@gmail.com" \
-            --environment "NEXT_PUBLIC_SITE_URL=https://anhelspb.com" \
+            --environment "NEXT_PUBLIC_SITE_URL=https://www.anhelspb.com" \
             --environment "NEXT_PUBLIC_GA_ID=${{ vars.NEXT_PUBLIC_GA_ID }}" \
             --environment "GIT_SHA=${{ github.sha }}"
 
       - name: Smoke-test /api/health
+        # Проверяем сайт так, как его видит посетитель, — через шлюз на
+        # www.anhelspb.com. Прямой адрес контейнера снаружи не отвечает (404),
+        # из-за чего раньше шаг ложно падал при успешной выкладке.
+        # Ждём, пока /api/health покажет коммит именно этой выкладки.
         run: |
-          ENDPOINT=$(yc serverless container get --id "${{ secrets.YC_CONTAINER_ID }}" --format json | jq -r '.url')
-          echo "Container URL: $ENDPOINT"
-          # 3 retries with 5-sec pause - first cold start can take ~3 s.
-          for i in 1 2 3; do
-            if curl -fsSL --max-time 10 "${ENDPOINT}/api/health" | tee /tmp/health.json; then
-              break
+          for i in $(seq 1 12); do
+            if curl -fsS --max-time 10 "https://www.anhelspb.com/api/health" -o /tmp/health.json \
+               && jq -e --arg sha "${{ github.sha }}" '.status == "ok" and .commit == $sha' /tmp/health.json >/dev/null; then
+              echo "OK: на сайте коммит ${{ github.sha }}"; cat /tmp/health.json; exit 0
             fi
-            sleep 5
+            echo "Попытка $i: новая версия ещё не отвечает, ждём 10 с"; sleep 10
           done
-          jq -e '.status == "ok"' /tmp/health.json
+          echo "Сайт не показал новую версию за 2 минуты"; cat /tmp/health.json 2>/dev/null; exit 1
+
+      - name: Notify search engines (IndexNow — Яндекс и Bing)
+        # Сообщаем Яндексу и Bing, что страницы обновились, — они переобходят
+        # сайт сразу, а не ждут планового визита робота. Ключ публичный по
+        # протоколу IndexNow (лежит в public/<key>.txt). Сбой уведомления
+        # не валит выкладку.
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: 9aa20ecf0f724f7a8d16c3eaad8e1adb
+        run: |
+          URLS=$(curl -fsS https://www.anhelspb.com/sitemap.xml | grep -o '<loc>[^<]*</loc>' | sed -e 's/<[^>]*>//g' | jq -R . | jq -s -c .)
+          BODY=$(jq -n -c --arg key "$INDEXNOW_KEY" --argjson urls "$URLS" \
+            '{host:"www.anhelspb.com", key:$key, keyLocation:("https://www.anhelspb.com/" + $key + ".txt"), urlList:$urls}')
+          for EP in https://yandex.com/indexnow https://api.indexnow.org/indexnow; do
+            CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST "$EP" -H 'Content-Type: application/json; charset=utf-8' -d "$BODY")
+            echo "$EP -> HTTP $CODE"
+          done

@@ -231,7 +231,7 @@ export function renderEmailShell(args: {
                     <p style="margin:0;font-family:${FONT};font-size:12px;line-height:1.6;color:${COLORS.muted};">
                       ANHEL<span style="color:${accent};">&reg;</span>
                       &nbsp;&middot;&nbsp; ООО «ПРОФИТ»
-                      &nbsp;&middot;&nbsp; <a href="https://anhelspb.com" style="color:${COLORS.muted};text-decoration:underline;">anhelspb.com</a>
+                      &nbsp;&middot;&nbsp; <a href="https://www.anhelspb.com" style="color:${COLORS.muted};text-decoration:underline;">anhelspb.com</a>
                       &nbsp;&middot;&nbsp; <a href="mailto:info@anhelspb.com" style="color:${COLORS.muted};text-decoration:underline;">info@anhelspb.com</a>
                     </p>
                     <p style="margin:8px 0 0;font-family:${FONT};font-size:11px;line-height:1.6;color:${COLORS.muted};">

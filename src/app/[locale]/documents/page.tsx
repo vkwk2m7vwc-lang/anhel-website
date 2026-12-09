@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { FileText, FileBadge, FileCog, Download, Building2 } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -45,6 +46,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "documents.meta" });
   return {
+    alternates: pageAlternates(locale, "/documents"),
     title: t("title"),
     description: t("description"),
   };

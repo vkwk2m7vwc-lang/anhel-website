@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { ProductHero } from "@/components/product-page/ProductHero";
@@ -39,6 +40,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const content = getHeatingUnitContent(locale);
   return {
+    alternates: pageAlternates(locale, "/products/heating-unit"),
     title: content.metaTitle,
     description: content.metaDescription,
     openGraph: {

@@ -8,7 +8,6 @@ import { LenisProvider } from "@/components/providers/LenisProvider";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { CustomCursor } from "@/components/layout/CustomCursor";
 import { PageTransition } from "@/components/layout/PageTransition";
 import { LoadingSplash } from "@/components/layout/LoadingSplash";
 import { AnchorScrollHandler } from "@/components/layout/AnchorScrollHandler";
@@ -52,7 +51,7 @@ export function generateStaticParams() {
  * URLs so search engines understand the locale graph.
  *
  * Root host comes from NEXT_PUBLIC_SITE_URL (overridable per
- * environment) with a fallback to anhelspb.com production.
+ * environment) with a fallback to www.anhelspb.com (canonical production host).
  *
  * Note: per-page metadata (e.g. /products has its own h1/title) is
  * NOT overridden by this layout — it remains responsible for the
@@ -68,17 +67,13 @@ export async function generateMetadata({
   if (!locales.includes(locale as Locale)) notFound();
 
   const t = await getTranslations({ locale, namespace: "meta.default" });
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anhelspb.com";
+  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.anhelspb.com";
 
-  // Build sibling locale URLs for hreflang. RU sits on the bare host;
-  // others get a `/<code>` prefix. `x-default` points at RU.
-  const languages: Record<string, string> = {};
-  for (const l of locales) {
-    languages[l] = l === "ru" ? base + "/" : `${base}/${l}`;
-  }
-  languages["x-default"] = base + "/";
-
-  const canonical = locale === "ru" ? base + "/" : `${base}/${locale}`;
+  // canonical и hreflang здесь НЕ задаём: layout общий для всех страниц,
+  // и раньше он ставил каждой странице canonical = главная, из-за чего
+  // поисковики считали страницы продуктов копиями главной. Теперь каждая
+  // страница задаёт свои адреса через pageAlternates() из "@/lib/seo".
+  // По той же причине убран openGraph.url.
 
   return {
     metadataBase: new URL(base),
@@ -87,15 +82,10 @@ export async function generateMetadata({
       template: "%s · ANHEL®",
     },
     description: t("description"),
-    alternates: {
-      canonical,
-      languages,
-    },
     openGraph: {
       type: "website",
       locale: t("og_locale"),
       siteName: t("site_name"),
-      url: canonical,
       // Social-preview уровень: короткий tagline + 3 факта.
       // НЕ дублируем `title`/`description` (это длинные SEO-формулы
       // для поиска и вкладки браузера) — у соц-карточки своя задача
@@ -203,7 +193,6 @@ export default async function LocaleLayout({
             <LenisProvider>
               <LoadingSplash />
               <AnchorScrollHandler />
-              <CustomCursor />
               <Header />
               <PageTransition>
                 <main id="main-content" className="min-h-screen">

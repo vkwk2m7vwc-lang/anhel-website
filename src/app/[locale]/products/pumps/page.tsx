@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Link } from "@/navigation";
 import { ChevronRight } from "lucide-react";
@@ -29,6 +30,7 @@ export async function generateMetadata({
     namespace: "products.families.pumps.meta",
   });
   return {
+    alternates: pageAlternates(locale, "/products/pumps"),
     title: t("title"),
     description: t("description"),
     openGraph: {

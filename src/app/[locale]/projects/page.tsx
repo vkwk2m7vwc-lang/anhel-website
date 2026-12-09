@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { useTranslations } from "next-intl";
@@ -12,9 +13,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "projects.meta" });
   return {
+    alternates: pageAlternates(locale, "/projects"),
     title: t("title"),
     description: t("description"),
-    alternates: { canonical: "/projects" },
   };
 }
 

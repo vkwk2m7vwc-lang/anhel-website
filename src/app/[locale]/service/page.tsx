@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
@@ -29,6 +30,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'service.meta' });
   return {
+    alternates: pageAlternates(locale, "/service"),
     title: t('title'),
     description: t('description'),
     openGraph: {

@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -73,6 +74,7 @@ export async function generateMetadata({
   const tMeta = await getTranslations({ locale, namespace: "common.ui.module" });
   if (!m) return { title: tMeta("not_found") };
   return {
+    alternates: pageAlternates(locale, `/products/heating-unit/${m.slug}`),
     title: `${m.title} · ANHEL`,
     description: m.tagline,
     openGraph: {

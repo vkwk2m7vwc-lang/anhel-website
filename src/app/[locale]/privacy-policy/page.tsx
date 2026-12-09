@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Link } from "@/navigation";
 import { useTranslations } from "next-intl";
@@ -25,6 +26,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "legal.privacy.meta" });
   return {
+    alternates: pageAlternates(locale, "/privacy-policy"),
     title: t("title"),
     description: t("description"),
   };
@@ -51,7 +53,7 @@ export default function PrivacyPolicyPage({
   );
   const siteLink = (
     <a
-      href="https://anhelspb.com"
+      href="https://www.anhelspb.com"
       className="underline decoration-[var(--color-hairline)] underline-offset-[3px] hover:decoration-[var(--color-secondary)]"
     >
       anhelspb.com
@@ -177,7 +179,7 @@ export default function PrivacyPolicyPage({
           <p>
             {t("s10.p1_before")}{" "}
             <a
-              href="https://anhelspb.com/privacy-policy"
+              href="https://www.anhelspb.com/privacy-policy"
               className="underline decoration-[var(--color-hairline)] underline-offset-[3px] hover:decoration-[var(--color-secondary)]"
             >
               anhelspb.com/privacy-policy

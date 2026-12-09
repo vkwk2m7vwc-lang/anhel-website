@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from 'next';
 import type { CSSProperties } from 'react';
 import { getTranslations } from 'next-intl/server';
@@ -23,6 +24,7 @@ export async function generateMetadata({
     namespace: 'quiz.pumps',
   });
   return {
+    alternates: pageAlternates(params.locale, "/quiz/pumps"),
     title: t('meta_title'),
     description: t('meta_description'),
   };

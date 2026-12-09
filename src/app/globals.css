@@ -162,15 +162,6 @@
     outline-offset: 4px;
     border-radius: 2px;
   }
-
-  /* Hide native cursor on desktop — CustomCursor takes over.
-     On touch / coarse pointer we restore default. */
-  @media (hover: hover) and (pointer: fine) {
-    body.anhel-cursor-active,
-    body.anhel-cursor-active * {
-      cursor: none;
-    }
-  }
 }
 
 @layer utilities {

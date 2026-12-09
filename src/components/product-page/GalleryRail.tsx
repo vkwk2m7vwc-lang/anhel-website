@@ -23,7 +23,7 @@ import type { GalleryContent, GalleryPhoto } from "@/content/products/types";
  *
  * On viewport <md the lane keeps its horizontal-scroll behaviour but
  * each tile sizes down so two are partially visible, hinting at the
- * scroll affordance. No manual prev/next buttons — the CustomCursor
+ * scroll affordance. No manual prev/next buttons — the (former) CustomCursor
  * drag + native scroll-snap carry the weight.
  */
 export function GalleryRail({ content }: { content: GalleryContent }) {

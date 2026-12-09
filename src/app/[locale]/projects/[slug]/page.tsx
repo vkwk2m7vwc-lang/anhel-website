@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/navigation";
@@ -39,9 +40,9 @@ export async function generateMetadata({
     .join(", ");
 
   return {
+    alternates: pageAlternates(params.locale, `/projects/${project.slug}`),
     title: t("detail.meta_title_template", { title }),
     description: t("detail.meta_description_template", { title, equipment }),
-    alternates: { canonical: `/projects/${project.slug}` },
   };
 }
 

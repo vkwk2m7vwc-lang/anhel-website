@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ServiceRequestForm } from '@/components/service/ServiceRequestForm';
@@ -19,6 +20,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'service.request_form' });
   return {
+    alternates: pageAlternates(locale, "/service/request"),
     title: t('meta_title'),
     description: t('meta_description'),
     robots: { index: false, follow: false },

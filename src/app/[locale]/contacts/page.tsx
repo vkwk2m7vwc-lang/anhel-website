@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Link } from "@/navigation";
 import { Mail, Phone } from "lucide-react";
@@ -41,6 +42,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "contacts.meta" });
   return {
+    alternates: pageAlternates(locale, "/contacts"),
     title: t("title"),
     description: t("description"),
   };

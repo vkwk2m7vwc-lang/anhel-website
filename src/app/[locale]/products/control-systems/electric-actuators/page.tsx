@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
@@ -32,6 +33,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const content = getElectricActuatorsContent(locale);
   return {
+    alternates: pageAlternates(locale, "/products/control-systems/electric-actuators"),
     title: content.metaTitle,
     description: content.metaDescription,
     openGraph: {

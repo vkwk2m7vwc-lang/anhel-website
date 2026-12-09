@@ -21,7 +21,7 @@ import { PROJECTS } from "@/content/projects/data";
  * disabled cards без детальной страницы.
  *
  * SITE_URL берётся из NEXT_PUBLIC_SITE_URL (preview-деплои), fallback
- * `https://anhelspb.com`.
+ * `https://www.anhelspb.com`.
  *
  * Route manifest (v1.20.8 audit followup #H6) собирается из 5 источников:
  *   1. STATIC_PATHS — корневые публичные страницы (главная, /products

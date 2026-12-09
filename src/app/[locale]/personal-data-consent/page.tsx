@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from "next";
 import { Link } from "@/navigation";
 import { useTranslations } from "next-intl";
@@ -20,6 +21,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "legal.consent.meta" });
   return {
+    alternates: pageAlternates(locale, "/personal-data-consent"),
     title: t("title"),
     description: t("description"),
   };
@@ -46,7 +48,7 @@ export default function PersonalDataConsentPage({
   );
   const siteLink = (
     <a
-      href="https://anhelspb.com"
+      href="https://www.anhelspb.com"
       className="underline decoration-[var(--color-hairline)] underline-offset-[3px] hover:decoration-[var(--color-secondary)]"
     >
       anhelspb.com

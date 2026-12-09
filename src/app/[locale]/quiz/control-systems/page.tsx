@@ -1,3 +1,4 @@
+import { pageAlternates } from "@/lib/seo";
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { QuizControlSystemsForm } from '@/components/products/QuizControlSystemsForm';
@@ -23,6 +24,7 @@ export async function generateMetadata({
     namespace: 'quiz.control_systems',
   });
   return {
+    alternates: pageAlternates(params.locale, "/quiz/control-systems"),
     title: t('meta_title'),
     description: t('meta_description'),
     robots: { index: false, follow: false },
