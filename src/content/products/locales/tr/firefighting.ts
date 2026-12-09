@@ -123,10 +123,7 @@ export const content: ProductContent = {
     tag: "08 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "İstasyonlarımızı kullanan konut kompleksleri ve endüstriyel tesisler.",
-    items: [
-      { id: "zhk-dmitrovsky", title: "Dmitrovsky Park konut kompleksi", location: "Moskova, 2023", equipment: "Sprinkler için 5 adet ANHEL HVS-NU pompa ünitesi", photo: { alt: "Dmitrovsky Park konut kompleksi, genel görünüm" } },
-      { id: "zhk-odingrad", title: "Odingrad konut kompleksi", location: "Odintsovo, 2022", equipment: "ANHEL HVS-NU sprinkler pompa ünitesi", photo: { alt: "Odingrad konut kompleksi, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Altı adım — iletişim bilgilerinden teknik sistem parametrelerine kadar. Bir iş günü içinde yanıt veriyoruz." },

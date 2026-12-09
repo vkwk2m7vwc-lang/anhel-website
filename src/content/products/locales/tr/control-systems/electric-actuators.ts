@@ -122,11 +122,7 @@ export const content: ProductContent = {
     tag: "08 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "ANHEL® vana kontrol panolarıyla tamamlanmış projeler.",
-    items: [
-      { id: "tula-pumps", title: "Tulachermet-Stal — pompa otomasyonu", location: "Tula", equipment: "Kontrol panoları + yazılım", photo: { alt: "Tulachermet-Stal, Tula" } },
-      { id: "varton", title: "Varton fabrikası", location: "Obninsk", equipment: "Elektrikli aktüatörlü endüstriyel soğutma sistemi", photo: { alt: "Varton fabrikası, Obninsk" } },
-      { id: "nasedkino", title: "Nasedkino altın madeni projesi", location: "Trans-Baykal", equipment: "Vanalar dahil 34 kontrol panosu", photo: { alt: "Nasedkino altın madeni tesisi" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Yedi adım — iletişim bilgilerinden vana panosu konfigürasyonuna kadar." },

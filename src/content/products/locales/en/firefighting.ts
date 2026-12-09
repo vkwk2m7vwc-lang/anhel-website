@@ -123,10 +123,7 @@ export const content: ProductContent = {
     tag: "08 · CASE STUDIES",
     title: "Already in operation",
     lede: "Residential complexes and industrial sites running our stations.",
-    items: [
-      { id: "zhk-dmitrovsky", title: "Dmitrovsky Park residential complex", location: "Moscow, 2023", equipment: "5 ANHEL HVS-NU pumping units for sprinkler", photo: { alt: "Dmitrovsky Park residential complex, general view" } },
-      { id: "zhk-odingrad", title: "Odingrad residential complex", location: "Odintsovo, 2022", equipment: "ANHEL HVS-NU sprinkler pumping unit", photo: { alt: "Odingrad residential complex, general view" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Six steps — from contact details to the technical system parameters. We respond within one working day." },

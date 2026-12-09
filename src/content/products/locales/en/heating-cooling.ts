@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "07 · CASE STUDIES",
     title: "Already in operation",
     lede: "Residential and commercial buildings running our heating and cooling units.",
-    items: [
-      { id: "zhk-placeholder-1", title: "Residential complex (example 1)", location: "Moscow", equipment: "ANHEL pumping station for the heating system", photo: { alt: "Residential complex, general view" } },
-      { id: "trc-placeholder", title: "Class-A shopping centre", location: "St. Petersburg", equipment: "ANHEL pumping station for the cooling system", photo: { alt: "Shopping centre, general view" } },
-      { id: "bc-placeholder", title: "Office building", location: "Moscow", equipment: "ANHEL pumping station for heating and cooling systems", photo: { alt: "Office building, general view" } },
-    ],
+    items: [],
   },
 
   quiz: {

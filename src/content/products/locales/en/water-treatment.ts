@@ -133,11 +133,7 @@ export const content: ProductContent = {
     tag: "07 · CASE STUDIES",
     title: "Already in operation",
     lede: "Industrial and commercial sites using our water-treatment units.",
-    items: [
-      { id: "industrial-placeholder", title: "Industrial site", location: "Moscow region", equipment: "ANHEL unit, softening + iron removal", photo: { alt: "Industrial site, general view" } },
-      { id: "hotel-placeholder", title: "5★ hotel", location: "St. Petersburg", equipment: "ANHEL unit, full water treatment", photo: { alt: "Hotel complex, general view" } },
-      { id: "zhk-placeholder", title: "Residential complex (example)", location: "Moscow", equipment: "ANHEL unit, softening for DHW", photo: { alt: "Residential complex, general view" } },
-    ],
+    items: [],
   },
 
   quiz: {

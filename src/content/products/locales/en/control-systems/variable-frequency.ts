@@ -124,11 +124,7 @@ export const content: ProductContent = {
     tag: "08 · CASE STUDIES",
     title: "Already in operation",
     lede: "Completed projects with ANHEL® control cabinets.",
-    items: [
-      { id: "moscow-osk", title: "Capital construction project", location: "Moscow", equipment: "Automation cabinet + distribution cabinet", photo: { alt: "Capital construction site, Moscow" } },
-      { id: "sibcable-cooling", title: "Sibkabel — shop cooling system", location: "Tomsk", equipment: "Chilled-water loop automation", photo: { alt: "Production shop, Tomsk" } },
-      { id: "tula-pumps", title: "Tulachermet-Stal", location: "Tula", equipment: "Pump-system automation and software", photo: { alt: "Industrial pumping station, Tula" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Seven steps — from contact details to the cabinet's technical parameters. We respond within one working day." },

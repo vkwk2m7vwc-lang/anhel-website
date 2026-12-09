@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "08 · CASE STUDIES",
     title: "Already in operation",
     lede: "Completed projects with ANHEL® smoke-control cabinets.",
-    items: [
-      { id: "life-warsaw", title: "Life Varshavskaya residential complex", location: "Moscow", equipment: "50 smoke-control cabinets", photo: { alt: "Life Varshavskaya residential complex" } },
-      { id: "arcus-smoke", title: "Arcus 4 business centre", location: "Moscow", equipment: "31 smoke-control cabinets", photo: { alt: "Arcus 4 business centre" } },
-      { id: "nasedkino", title: "Nasedkino gold-mining project", location: "Trans-Baikal", equipment: "34 control cabinets including smoke control", photo: { alt: "Nasedkino gold-mining facility" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Seven steps — from contact details to the smoke-control system configuration." },

@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "08 · CASE STUDIES",
     title: "Already in operation",
     lede: "Completed projects with ANHEL® control cabinets for KNS and treatment works.",
-    items: [
-      { id: "primorye-treatment", title: "Treatment works, Primorye", location: "Artyom, Primorsky Krai", equipment: "KNS control cabinets", photo: { alt: "Treatment works, Primorsky Krai" } },
-      { id: "mriya", title: "Mriya Resort & SPA", location: "Yalta, Crimea", equipment: "Control-cabinet system", photo: { alt: "Mriya Resort, Yalta" } },
-      { id: "industrial-zone", title: "Industrial site", location: "Moscow region", equipment: "Cabinets for drainage and KNS", photo: { alt: "Industrial site, Moscow region" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Seven steps — from contact details to the technical parameters of the KNS." },

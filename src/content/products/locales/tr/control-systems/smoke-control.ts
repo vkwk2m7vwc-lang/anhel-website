@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "08 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "ANHEL® duman tahliye panolarıyla tamamlanmış projeler.",
-    items: [
-      { id: "life-warsaw", title: "Life Varshavskaya konut kompleksi", location: "Moskova", equipment: "50 duman tahliye panosu", photo: { alt: "Life Varshavskaya konut kompleksi" } },
-      { id: "arcus-smoke", title: "Arcus 4 iş merkezi", location: "Moskova", equipment: "31 duman tahliye panosu", photo: { alt: "Arcus 4 iş merkezi" } },
-      { id: "nasedkino", title: "Nasedkino altın madeni projesi", location: "Trans-Baykal", equipment: "Duman tahliye dahil 34 kontrol panosu", photo: { alt: "Nasedkino altın madeni tesisi" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Yedi adım — iletişim bilgilerinden duman tahliye sistemi konfigürasyonuna kadar." },

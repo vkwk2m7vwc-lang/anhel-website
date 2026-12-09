@@ -119,11 +119,7 @@ export const content: ProductContent = {
     tag: "07 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "Uzak lokasyonlar ve özel yerleşim gereksinimleri olan projeler.",
-    items: [
-      { id: "industrial-placeholder", title: "Endüstriyel tesis", location: "Moskova bölgesi", equipment: "ANHEL konteyner ünite, su temini", photo: { alt: "Endüstriyel tesis, genel görünüm" } },
-      { id: "fire-placeholder", title: "Lojistik merkez", location: "Leningrad bölgesi", equipment: "ANHEL konteyner ünite, yangın koruma", photo: { alt: "Lojistik merkez, genel görünüm" } },
-      { id: "fiberglass-placeholder", title: "Konut kompleksi", location: "Moskova", equipment: "ANHEL CTP ünite, soğuk su temini", photo: { alt: "Konut kompleksi, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "08 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Altı adım — iletişim bilgilerinden teknik sistem parametrelerine kadar. Bir iş günü içinde yanıt veriyoruz." },

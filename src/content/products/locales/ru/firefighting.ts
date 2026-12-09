@@ -330,22 +330,7 @@ export const content: ProductContent = {
     tag: "08 · КЕЙСЫ",
     title: "Где уже работает",
     lede: "Жилые комплексы и промышленные площадки под нашими станциями.",
-    items: [
-      {
-        id: "zhk-dmitrovsky",
-        title: "ЖК «Дмитровский парк»",
-        location: "Москва, 2023",
-        equipment: "5 насосных установок ANHEL HVS-NU для АПТ",
-        photo: { alt: "Жилой комплекс «Дмитровский парк», общий вид" },
-      },
-      {
-        id: "zhk-odingrad",
-        title: "ЖК «Одинград»",
-        location: "Одинцово, 2022",
-        equipment: "Насосная установка ANHEL HVS-NU АПТ",
-        photo: { alt: "Жилой комплекс «Одинград», общий вид" },
-      },
-    ],
+    items: [],
   },
 
   // Section 10 «Опросный лист». Only the header copy is per-product —

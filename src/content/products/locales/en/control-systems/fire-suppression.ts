@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "08 · CASE STUDIES",
     title: "Already in operation",
     lede: "Completed projects with ANHEL® fire-suppression cabinets.",
-    items: [
-      { id: "evolution-tower", title: "Evolution Tower, Moscow-City", location: "Moscow", equipment: "Fire-pump control cabinets", photo: { alt: "Moscow-City, Evolution Tower" } },
-      { id: "arcus", title: "Arcus 4 business centre", location: "Moscow", equipment: "31 cabinets (including fire suppression)", photo: { alt: "Arcus 4 business centre" } },
-      { id: "warehouse", title: "Logistics centre", location: "Moscow region", equipment: "Cabinets for deluge and sprinkler systems", photo: { alt: "Logistics warehouse, Moscow region" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Seven steps — from contact details to the technical parameters of the fire-suppression system." },

@@ -126,11 +126,7 @@ export const content: ProductContent = {
     tag: "06 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "Isı istasyonlarımızı kullanan konut ve ticari binalar.",
-    items: [
-      { id: "zhk-placeholder-1", title: "Konut kompleksi (örnek 1)", location: "Moskova", equipment: "ANHEL ısı istasyonu, ısıtma + DHW", photo: { alt: "Konut kompleksi, genel görünüm" } },
-      { id: "zhk-placeholder-2", title: "Konut kompleksi (örnek 2)", location: "St. Petersburg", equipment: "ANHEL ısı istasyonu, kapalı ısıtma devresi", photo: { alt: "Konut kompleksi, genel görünüm" } },
-      { id: "bc-placeholder", title: "A sınıfı ofis binası", location: "Moskova", equipment: "ANHEL ısı istasyonu, kombine + soğutma", photo: { alt: "Ofis binası, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: {

@@ -119,11 +119,7 @@ export const content: ProductContent = {
     tag: "07 · CASE STUDIES",
     title: "Already in operation",
     lede: "Heat substations and closed heating networks running our APBUs.",
-    items: [
-      { id: "ctp-placeholder", title: "Residential district heat substation", location: "Moscow", equipment: "ANHEL APBU, pressure holding in heating loops", photo: { alt: "Central heat substation, general view" } },
-      { id: "boiler-placeholder", title: "Industrial boiler house", location: "Moscow region", equipment: "ANHEL APBU, deaeration and make-up", photo: { alt: "Industrial boiler house, general view" } },
-      { id: "zhk-placeholder", title: "Residential complex (example)", location: "St. Petersburg", equipment: "ANHEL APBU, pressure holding in an apartment building", photo: { alt: "Residential complex, general view" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "08 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Six steps — from contact details to the technical system parameters. We respond within one working day." },

@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "08 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "ANHEL® yangın söndürme panolarıyla tamamlanmış projeler.",
-    items: [
-      { id: "evolution-tower", title: "Evolution Tower, Moskova-City", location: "Moskova", equipment: "Yangın pompası kontrol panoları", photo: { alt: "Moskova-City, Evolution Tower" } },
-      { id: "arcus", title: "Arcus 4 iş merkezi", location: "Moskova", equipment: "31 pano (yangın söndürme dahil)", photo: { alt: "Arcus 4 iş merkezi" } },
-      { id: "warehouse", title: "Lojistik merkez", location: "Moskova bölgesi", equipment: "Drençer ve sprinkler sistemleri için panolar", photo: { alt: "Lojistik depo, Moskova bölgesi" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Yedi adım — iletişim bilgilerinden yangın söndürme sisteminin teknik parametrelerine kadar." },

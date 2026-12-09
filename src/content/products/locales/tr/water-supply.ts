@@ -140,11 +140,7 @@ export const content: ProductContent = {
     tag: "07 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "Soğuk su / DHW istasyonlarımızı kullanan konut ve ticari binalar.",
-    items: [
-      { id: "zhk-placeholder-1", title: "Konut kompleksi (örnek 1)", location: "Moskova", equipment: "ANHEL soğuk su pompa istasyonu", photo: { alt: "Konut kompleksi, genel görünüm" } },
-      { id: "zhk-placeholder-2", title: "Konut kompleksi (örnek 2)", location: "St. Petersburg", equipment: "ANHEL basınç artırma istasyonu", photo: { alt: "Konut kompleksi, genel görünüm" } },
-      { id: "bc-placeholder", title: "A sınıfı ofis binası", location: "Moskova", equipment: "ANHEL soğuk su + DHW istasyonu", photo: { alt: "Ofis binası, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: {

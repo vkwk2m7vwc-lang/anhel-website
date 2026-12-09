@@ -122,11 +122,7 @@ export const content: ProductContent = {
     tag: "08 · CASE STUDIES",
     title: "Already in operation",
     lede: "Completed projects with ANHEL® valve-control cabinets.",
-    items: [
-      { id: "tula-pumps", title: "Tulachermet-Stal — pump automation", location: "Tula", equipment: "Control cabinets + software", photo: { alt: "Tulachermet-Stal, Tula" } },
-      { id: "varton", title: "Varton plant", location: "Obninsk", equipment: "Industrial cooling system with electric-actuated valves", photo: { alt: "Varton plant, Obninsk" } },
-      { id: "nasedkino", title: "Nasedkino gold-mining project", location: "Trans-Baikal", equipment: "34 control cabinets, valves included", photo: { alt: "Nasedkino gold-mining facility" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Seven steps — from contact details to valve-cabinet configuration." },

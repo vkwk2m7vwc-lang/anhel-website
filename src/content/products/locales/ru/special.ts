@@ -301,29 +301,7 @@ export const content: ProductContent = {
     tag: "07 · КЕЙСЫ",
     title: "Где уже работает",
     lede: "Удалённые площадки и объекты с особыми требованиями к компоновке.",
-    items: [
-      {
-        id: "industrial-placeholder",
-        title: "Промышленный объект",
-        location: "Московская область",
-        equipment: "Контейнерное исполнение ANHEL, водоснабжение",
-        photo: { alt: "Промышленная площадка, общий вид" },
-      },
-      {
-        id: "fire-placeholder",
-        title: "Логистический комплекс",
-        location: "Ленинградская область",
-        equipment: "Контейнерное исполнение ANHEL, пожаротушение",
-        photo: { alt: "Логистический комплекс, общий вид" },
-      },
-      {
-        id: "fiberglass-placeholder",
-        title: "Жилой комплекс",
-        location: "Москва",
-        equipment: "Стеклопластиковое исполнение ANHEL, ХВС",
-        photo: { alt: "Жилой комплекс, общий вид" },
-      },
-    ],
+    items: [],
   },
 
   quiz: {

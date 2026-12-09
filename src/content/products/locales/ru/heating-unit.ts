@@ -299,29 +299,7 @@ export const content: ProductContent = {
     tag: "06 · КЕЙСЫ",
     title: "Где уже работает",
     lede: "Жилые комплексы и коммерческие объекты с нашими ИТП.",
-    items: [
-      {
-        id: "zhk-placeholder-1",
-        title: "ЖК «Пример №1»",
-        location: "Москва",
-        equipment: "ИТП ANHEL, отопление + ГВС",
-        photo: { alt: "Жилой комплекс, общий вид" },
-      },
-      {
-        id: "zhk-placeholder-2",
-        title: "ЖК «Пример №2»",
-        location: "Санкт-Петербург",
-        equipment: "ИТП ANHEL, закрытая система отопления",
-        photo: { alt: "Жилой комплекс, общий вид" },
-      },
-      {
-        id: "bc-placeholder",
-        title: "Бизнес-центр класса А",
-        location: "Москва",
-        equipment: "ИТП ANHEL, совмещённый + холодоснабжение",
-        photo: { alt: "Бизнес-центр, общий вид" },
-      },
-    ],
+    items: [],
   },
 
   quiz: {

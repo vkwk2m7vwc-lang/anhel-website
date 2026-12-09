@@ -132,11 +132,7 @@ export const content: ProductContent = {
     tag: "07 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "Su arıtma ünitelerimizi kullanan endüstriyel ve ticari tesisler.",
-    items: [
-      { id: "industrial-placeholder", title: "Endüstriyel tesis", location: "Moskova bölgesi", equipment: "ANHEL ünite, yumuşatma + demir giderme", photo: { alt: "Endüstriyel tesis, genel görünüm" } },
-      { id: "hotel-placeholder", title: "5★ otel", location: "St. Petersburg", equipment: "ANHEL ünite, tam su arıtma", photo: { alt: "Otel kompleksi, genel görünüm" } },
-      { id: "zhk-placeholder", title: "Konut kompleksi (örnek)", location: "Moskova", equipment: "ANHEL ünite, DHW için yumuşatma", photo: { alt: "Konut kompleksi, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: {

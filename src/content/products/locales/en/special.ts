@@ -119,11 +119,7 @@ export const content: ProductContent = {
     tag: "07 · CASE STUDIES",
     title: "Already in operation",
     lede: "Remote locations and projects with specific layout requirements.",
-    items: [
-      { id: "industrial-placeholder", title: "Industrial site", location: "Moscow region", equipment: "ANHEL container unit, water supply", photo: { alt: "Industrial site, general view" } },
-      { id: "fire-placeholder", title: "Logistics centre", location: "Leningrad region", equipment: "ANHEL container unit, fire protection", photo: { alt: "Logistics centre, general view" } },
-      { id: "fiberglass-placeholder", title: "Residential complex", location: "Moscow", equipment: "ANHEL GRP unit, cold-water supply", photo: { alt: "Residential complex, general view" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "08 · SPECIFICATION SHEET", title: "Sizing for your project", lede: "Six steps — from contact details to the technical system parameters. We respond within one working day." },

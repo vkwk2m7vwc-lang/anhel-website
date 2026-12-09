@@ -266,29 +266,7 @@ export const content: ProductContent = {
     tag: "08 · КЕЙСЫ",
     title: "Где уже работает",
     lede: "Реализованные проекты с шкафами противодымной защиты ANHEL®.",
-    items: [
-      {
-        id: "life-warsaw",
-        title: "ЖК «Life Варшавская»",
-        location: "Москва",
-        equipment: "50 шкафов дымоудаления",
-        photo: { alt: "ЖК Life Варшавская" },
-      },
-      {
-        id: "arcus-smoke",
-        title: "БЦ «Аркус 4»",
-        location: "Москва",
-        equipment: "31 шкаф противодымной защиты",
-        photo: { alt: "Бизнес-центр Аркус 4" },
-      },
-      {
-        id: "nasedkino",
-        title: "Золоторудное «Наседкино»",
-        location: "Забайкалье",
-        equipment: "34 шкафа управления, включая дымоудаление",
-        photo: { alt: "Золоторудное предприятие Наседкино" },
-      },
-    ],
+    items: [],
   },
 
   quiz: {

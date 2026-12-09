@@ -312,29 +312,7 @@ export const content: ProductContent = {
     tag: "07 · КЕЙСЫ",
     title: "Где уже работает",
     lede: "Жилые комплексы и коммерческие объекты под нашими станциями ХВС/ГВС.",
-    items: [
-      {
-        id: "zhk-placeholder-1",
-        title: "ЖК «Пример №1»",
-        location: "Москва",
-        equipment: "Насосная станция ANHEL для ХВС",
-        photo: { alt: "Жилой комплекс, общий вид" },
-      },
-      {
-        id: "zhk-placeholder-2",
-        title: "ЖК «Пример №2»",
-        location: "Санкт-Петербург",
-        equipment: "Станция повышения давления ANHEL",
-        photo: { alt: "Жилой комплекс, общий вид" },
-      },
-      {
-        id: "bc-placeholder",
-        title: "Бизнес-центр класса А",
-        location: "Москва",
-        equipment: "Станция ХВС + ГВС ANHEL",
-        photo: { alt: "Бизнес-центр, общий вид" },
-      },
-    ],
+    items: [],
   },
 
   quiz: {

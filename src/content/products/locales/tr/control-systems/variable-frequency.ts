@@ -124,11 +124,7 @@ export const content: ProductContent = {
     tag: "08 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "ANHEL® kontrol panolarıyla tamamlanmış projeler.",
-    items: [
-      { id: "moscow-osk", title: "Yapı inşaat projesi", location: "Moskova", equipment: "Otomasyon panosu + dağıtım panosu", photo: { alt: "Yapı inşaat sahası, Moskova" } },
-      { id: "sibcable-cooling", title: "Sibkabel — atölye soğutma sistemi", location: "Tomsk", equipment: "Soğutulmuş su devresi otomasyonu", photo: { alt: "Üretim atölyesi, Tomsk" } },
-      { id: "tula-pumps", title: "Tulachermet-Stal", location: "Tula", equipment: "Pompa sistemi otomasyonu ve yazılımı", photo: { alt: "Endüstriyel pompa istasyonu, Tula" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Yedi adım — iletişim bilgilerinden panonun teknik parametrelerine kadar. Bir iş günü içinde yanıt veriyoruz." },

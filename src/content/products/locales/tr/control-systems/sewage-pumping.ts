@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "08 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "KNS ve arıtma tesisleri için ANHEL® kontrol panolarıyla tamamlanmış projeler.",
-    items: [
-      { id: "primorye-treatment", title: "Primorye arıtma tesisleri", location: "Artyom, Primorsky Krai", equipment: "KNS kontrol panoları", photo: { alt: "Arıtma tesisi, Primorsky Krai" } },
-      { id: "mriya", title: "Mriya Resort & SPA", location: "Yalta, Kırım", equipment: "Kontrol panosu sistemi", photo: { alt: "Mriya Resort, Yalta" } },
-      { id: "industrial-zone", title: "Endüstriyel saha", location: "Moskova bölgesi", equipment: "Drenaj ve KNS panoları", photo: { alt: "Endüstriyel saha, Moskova bölgesi" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "09 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Yedi adım — iletişim bilgilerinden KNS'nin teknik parametrelerine kadar." },

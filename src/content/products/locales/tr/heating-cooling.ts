@@ -123,11 +123,7 @@ export const content: ProductContent = {
     tag: "07 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "Isıtma ve soğutma ünitelerimizi kullanan konut ve ticari binalar.",
-    items: [
-      { id: "zhk-placeholder-1", title: "Konut kompleksi (örnek 1)", location: "Moskova", equipment: "Isıtma sistemi için ANHEL pompa istasyonu", photo: { alt: "Konut kompleksi, genel görünüm" } },
-      { id: "trc-placeholder", title: "A sınıfı AVM", location: "St. Petersburg", equipment: "Soğutma sistemi için ANHEL pompa istasyonu", photo: { alt: "AVM, genel görünüm" } },
-      { id: "bc-placeholder", title: "Ofis binası", location: "Moskova", equipment: "Isıtma ve soğutma sistemleri için ANHEL pompa istasyonu", photo: { alt: "Ofis binası, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: {

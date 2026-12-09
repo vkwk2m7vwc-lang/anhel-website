@@ -128,11 +128,7 @@ export const content: ProductContent = {
     tag: "06 · CASE STUDIES",
     title: "Already in operation",
     lede: "Residential and commercial buildings using our heat substations.",
-    items: [
-      { id: "zhk-placeholder-1", title: "Residential complex (example 1)", location: "Moscow", equipment: "ANHEL heat substation, heating + DHW", photo: { alt: "Residential complex, general view" } },
-      { id: "zhk-placeholder-2", title: "Residential complex (example 2)", location: "St. Petersburg", equipment: "ANHEL heat substation, closed heating circuit", photo: { alt: "Residential complex, general view" } },
-      { id: "bc-placeholder", title: "Class-A office building", location: "Moscow", equipment: "ANHEL heat substation, combined + cooling", photo: { alt: "Office building, general view" } },
-    ],
+    items: [],
   },
 
   quiz: {

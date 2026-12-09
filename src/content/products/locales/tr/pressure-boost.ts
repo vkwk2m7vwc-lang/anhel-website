@@ -119,11 +119,7 @@ export const content: ProductContent = {
     tag: "07 · VAKA ÇALIŞMALARI",
     title: "Halihazırda çalışıyor",
     lede: "APBU'larımızı kullanan ısı istasyonları ve kapalı ısıtma şebekeleri.",
-    items: [
-      { id: "ctp-placeholder", title: "Konut bölgesi ısı istasyonu", location: "Moskova", equipment: "ANHEL APBU, ısıtma devrelerinde basınç koruma", photo: { alt: "Merkezi ısı istasyonu, genel görünüm" } },
-      { id: "boiler-placeholder", title: "Endüstriyel kazan dairesi", location: "Moskova bölgesi", equipment: "ANHEL APBU, hava giderme ve takviye", photo: { alt: "Endüstriyel kazan dairesi, genel görünüm" } },
-      { id: "zhk-placeholder", title: "Konut kompleksi (örnek)", location: "St. Petersburg", equipment: "ANHEL APBU, apartman binasında basınç koruma", photo: { alt: "Konut kompleksi, genel görünüm" } },
-    ],
+    items: [],
   },
 
   quiz: { tag: "08 · TEKNİK VERİ FORMU", title: "Projenize özel boyutlandırma", lede: "Altı adım — iletişim bilgilerinden teknik sistem parametrelerine kadar. Bir iş günü içinde yanıt veriyoruz." },

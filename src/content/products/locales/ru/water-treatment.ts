@@ -266,29 +266,7 @@ export const content: ProductContent = {
     tag: "07 · КЕЙСЫ",
     title: "Где уже работает",
     lede: "Промышленные и коммерческие объекты с нашими установками водоподготовки.",
-    items: [
-      {
-        id: "industrial-placeholder",
-        title: "Промышленное предприятие",
-        location: "Московская область",
-        equipment: "Установка ANHEL, умягчение + обезжелезивание",
-        photo: { alt: "Промышленный объект, общий вид" },
-      },
-      {
-        id: "hotel-placeholder",
-        title: "Гостиница 5★",
-        location: "Санкт-Петербург",
-        equipment: "Установка ANHEL, комплексная водоподготовка",
-        photo: { alt: "Гостиничный комплекс, общий вид" },
-      },
-      {
-        id: "zhk-placeholder",
-        title: "ЖК «Пример»",
-        location: "Москва",
-        equipment: "Установка ANHEL, умягчение для ГВС",
-        photo: { alt: "Жилой комплекс, общий вид" },
-      },
-    ],
+    items: [],
   },
 
   quiz: {
