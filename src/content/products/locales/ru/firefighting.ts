@@ -357,7 +357,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "Декларация соответствия ЕАЭС — насосные установки пожаротушения ANHEL®",
-        size: "0.86 МБ",
+        size: "1.33 МБ",
         href: "/docs/firefighting/cert-deklaratsiya.pdf",
       },
       {

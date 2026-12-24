@@ -152,7 +152,7 @@ export const content: ProductContent = {
         id: "sanpin",
         mono: "05",
         title: "СанПиН 2.1.4.1074-01 compliance",
-        body: "Output water meets the requirements for drinking water of centralised systems. EAEU declaration of conformity № RU Д-RU.РA01.B.55819/21.",
+        body: "Output water meets the requirements for drinking water of centralised systems. EAEU declaration of conformity № RU Д-RU.РА04.В.67220/26.",
       },
       {
         id: "russian-mfg",
@@ -194,7 +194,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "EAEU declaration of conformity — ANHEL® water treatment units",
-        size: "0.49 MB",
+        size: "1.91 MB",
         href: "/docs/water-treatment/cert-deklaratsiya.pdf",
       },
     ],

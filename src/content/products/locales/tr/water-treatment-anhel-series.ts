@@ -150,7 +150,7 @@ export const content: ProductContent = {
         id: "sanpin",
         mono: "05",
         title: "СанПиН 2.1.4.1074-01 uyumu",
-        body: "Çıkış suyu, merkezi sistemlerin içme suyu gereksinimlerini karşılar. EAEU uygunluk beyanı № RU Д-RU.РA01.B.55819/21.",
+        body: "Çıkış suyu, merkezi sistemlerin içme suyu gereksinimlerini karşılar. EAEU uygunluk beyanı № RU Д-RU.РА04.В.67220/26.",
       },
       {
         id: "russian-mfg",
@@ -192,7 +192,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "EAEU uygunluk beyanı — ANHEL® su arıtma üniteleri",
-        size: "0,49 MB",
+        size: "1,91 MB",
         href: "/docs/water-treatment/cert-deklaratsiya.pdf",
       },
     ],

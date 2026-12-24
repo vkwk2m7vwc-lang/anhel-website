@@ -147,7 +147,7 @@ export const content: ProductContent = {
     lede: "EAEU Uygunluk Beyannamesi, teknik veri formu ve kılavuz — tasarım ve kabul için.",
     items: [
       { id: "oprosnik", title: "Su arıtma ünitesi teknik veri formu", size: "39 KB", href: "/docs/water-treatment/oprosnyi-list-tr.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Uygunluk Beyannamesi — ANHEL® su arıtma üniteleri", size: "0,49 MB", href: "/docs/water-treatment/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Uygunluk Beyannamesi — ANHEL® su arıtma üniteleri", size: "1,91 MB", href: "/docs/water-treatment/cert-deklaratsiya.pdf" },
     ],
   },
 

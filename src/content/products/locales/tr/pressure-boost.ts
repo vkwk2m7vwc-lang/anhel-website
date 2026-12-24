@@ -130,7 +130,7 @@ export const content: ProductContent = {
     lede: "Teknik veri formu, sertifikalar ve kılavuz — tasarım ve kabul için.",
     items: [
       { id: "oprosnik", title: "Pompa istasyonu teknik veri formu", size: "40 KB", href: "/docs/pressure-boost/oprosnyi-list-tr.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Uygunluk Beyannamesi — ANHEL® basınç koruma üniteleri", size: "0,86 MB", href: "/docs/pressure-boost/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Uygunluk Beyannamesi — ANHEL® basınç koruma üniteleri", size: "1,33 MB", href: "/docs/pressure-boost/cert-deklaratsiya.pdf" },
       { id: "manual", title: "Kullanım kılavuzu — ANHEL® SPD tipi pompa istasyonları", size: "63 KB", href: "/docs/pressure-boost/manual-tr.pdf" },
     ],
   },

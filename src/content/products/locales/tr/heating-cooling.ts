@@ -138,7 +138,7 @@ export const content: ProductContent = {
     lede: "Teknik veri formu, sertifikalar ve kılavuz — tasarım ve kabul için.",
     items: [
       { id: "oprosnik", title: "Pompa istasyonu teknik veri formu", size: "42 KB", href: "/docs/heating-cooling/oprosnyi-list-tr.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Uygunluk Beyannamesi — ANHEL® ısıtma-soğutma pompa istasyonları", size: "0,86 MB", href: "/docs/heating-cooling/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Uygunluk Beyannamesi — ANHEL® ısıtma-soğutma pompa istasyonları", size: "1,33 MB", href: "/docs/heating-cooling/cert-deklaratsiya.pdf" },
       { id: "manual", title: "Kullanım kılavuzu — ANHEL® SPD tipi pompa istasyonları", size: "63 KB", href: "/docs/heating-cooling/manual-tr.pdf" },
     ],
   },

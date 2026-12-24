@@ -138,7 +138,7 @@ export const content: ProductContent = {
     lede: "Specification sheet, certificates and manual — for design and acceptance.",
     items: [
       { id: "oprosnik", title: "Pumping-station specification sheet", size: "40 KB", href: "/docs/heating-cooling/oprosnyi-list-en.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® heating-and-cooling pumping stations", size: "0.86 MB", href: "/docs/heating-cooling/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® heating-and-cooling pumping stations", size: "1.33 MB", href: "/docs/heating-cooling/cert-deklaratsiya.pdf" },
       { id: "manual", title: "Operating manual — ANHEL® SPD-type pumping stations", size: "61 KB", href: "/docs/heating-cooling/manual-en.pdf" },
     ],
   },

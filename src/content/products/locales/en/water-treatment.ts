@@ -148,7 +148,7 @@ export const content: ProductContent = {
     lede: "EAEU Conformity Declaration, specification sheet and manual — for design and acceptance.",
     items: [
       { id: "oprosnik", title: "Water-treatment unit specification sheet", size: "37 KB", href: "/docs/water-treatment/oprosnyi-list-en.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® water-treatment units", size: "0.49 MB", href: "/docs/water-treatment/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® water-treatment units", size: "1.91 MB", href: "/docs/water-treatment/cert-deklaratsiya.pdf" },
     ],
   },
 

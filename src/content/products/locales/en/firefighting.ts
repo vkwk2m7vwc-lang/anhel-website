@@ -134,7 +134,7 @@ export const content: ProductContent = {
     lede: "EAEU Conformity Declaration, specification sheet and manual — for design and acceptance.",
     items: [
       { id: "oprosnik", title: "Pumping-station specification sheet", size: "40 KB", href: "/docs/firefighting/oprosnyi-list-en.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® fire-protection pumping stations", size: "0.86 MB", href: "/docs/firefighting/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® fire-protection pumping stations", size: "1.33 MB", href: "/docs/firefighting/cert-deklaratsiya.pdf" },
       { id: "manual", title: "Operating manual — ANHEL® SPD-type pumping stations", size: "61 KB", href: "/docs/firefighting/manual-en.pdf" },
     ],
   },

@@ -78,11 +78,11 @@ const CATEGORIES: readonly DocCategoryData[] = [
       { key: "pumps_special_q", href: "/docs/special/oprosnyi-list.pdf", size: "1.45 MB" },
     ],
     certificates: [
-      { key: "pumps_water_supply_cert", href: "/docs/water-supply/cert-deklaratsiya.pdf", size: "0.86 MB" },
-      { key: "pumps_firefighting_cert", href: "/docs/firefighting/cert-deklaratsiya.pdf", size: "0.86 MB" },
-      { key: "pumps_heating_cooling_cert", href: "/docs/heating-cooling/cert-deklaratsiya.pdf", size: "0.86 MB" },
-      { key: "pumps_pressure_boost_cert", href: "/docs/pressure-boost/cert-deklaratsiya.pdf", size: "0.86 MB" },
-      { key: "pumps_special_cert", href: "/docs/special/cert-deklaratsiya.pdf", size: "0.86 MB" },
+      { key: "pumps_water_supply_cert", href: "/docs/water-supply/cert-deklaratsiya.pdf", size: "1.33 MB" },
+      { key: "pumps_firefighting_cert", href: "/docs/firefighting/cert-deklaratsiya.pdf", size: "1.33 MB" },
+      { key: "pumps_heating_cooling_cert", href: "/docs/heating-cooling/cert-deklaratsiya.pdf", size: "1.33 MB" },
+      { key: "pumps_pressure_boost_cert", href: "/docs/pressure-boost/cert-deklaratsiya.pdf", size: "1.33 MB" },
+      { key: "pumps_special_cert", href: "/docs/special/cert-deklaratsiya.pdf", size: "1.33 MB" },
     ],
     manuals: [
       { key: "pumps_water_supply_manual", href: "/docs/water-supply/manual.pdf", size: "1.38 MB" },
@@ -107,7 +107,7 @@ const CATEGORIES: readonly DocCategoryData[] = [
       { key: "water_treatment_q", href: "/docs/water-treatment/oprosnyi-list.pdf", size: "2.17 MB" },
     ],
     certificates: [
-      { key: "water_treatment_cert", href: "/docs/water-treatment/cert-deklaratsiya.pdf", size: "0.49 MB" },
+      { key: "water_treatment_cert", href: "/docs/water-treatment/cert-deklaratsiya.pdf", size: "1.91 MB" },
     ],
   },
   {

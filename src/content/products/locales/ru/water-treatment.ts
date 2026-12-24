@@ -289,7 +289,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "Декларация соответствия ЕАЭС — установки водоподготовки ANHEL®",
-        size: "0.49 МБ",
+        size: "1.91 МБ",
         href: "/docs/water-treatment/cert-deklaratsiya.pdf",
       },
     ],

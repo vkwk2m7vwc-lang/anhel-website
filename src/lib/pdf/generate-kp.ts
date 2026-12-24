@@ -709,7 +709,7 @@ export async function generateVpuKpPdf(input: KpPdfInput): Promise<Uint8Array> {
   p5y -= 18;
   drawText(
     p5,
-    "Декларация о соответствии ЕАЭС № RU Д-RU.РA01.B.55819/21 от 11.10.2021",
+    "Декларация о соответствии ЕАЭС № RU Д-RU.РА04.В.67220/26 от 01.06.2026",
     MARGIN,
     p5y,
     { font: fontBold, size: 11, color: HEADING },

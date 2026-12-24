@@ -275,7 +275,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "Декларация соответствия ЕАЭС — установки поддержания давления ANHEL®",
-        size: "0.86 МБ",
+        size: "1.33 МБ",
         href: "/docs/pressure-boost/cert-deklaratsiya.pdf",
       },
       {

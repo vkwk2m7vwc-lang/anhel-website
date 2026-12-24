@@ -197,7 +197,7 @@ export const content: ProductContent = {
         id: "sanpin",
         mono: "05",
         title: "Соответствие СанПиН 2.1.4.1074-01",
-        body: "Качество выходной воды соответствует требованиям к питьевой воде централизованных систем. Декларация ЕАЭС № RU Д-RU.РA01.B.55819/21.",
+        body: "Качество выходной воды соответствует требованиям к питьевой воде централизованных систем. Декларация ЕАЭС № RU Д-RU.РА04.В.67220/26.",
       },
       {
         id: "russian-mfg",
@@ -241,7 +241,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "Декларация соответствия ЕАЭС — установки водоподготовки ANHEL®",
-        size: "0.49 МБ",
+        size: "1.91 МБ",
         href: "/docs/water-treatment/cert-deklaratsiya.pdf",
       },
     ],

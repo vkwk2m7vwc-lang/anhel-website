@@ -324,7 +324,7 @@ export const content: ProductContent = {
       {
         id: "cert-deklaratsiya",
         title: "Декларация соответствия ЕАЭС — насосные установки специального исполнения ANHEL®",
-        size: "0.86 МБ",
+        size: "1.33 МБ",
         href: "/docs/special/cert-deklaratsiya.pdf",
       },
       {

@@ -130,7 +130,7 @@ export const content: ProductContent = {
     lede: "Specification sheet, certificates and manual — for design and acceptance.",
     items: [
       { id: "oprosnik", title: "Pumping-station specification sheet", size: "38 KB", href: "/docs/pressure-boost/oprosnyi-list-en.pdf" },
-      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® pressure-boosting units", size: "0.86 MB", href: "/docs/pressure-boost/cert-deklaratsiya.pdf" },
+      { id: "cert-deklaratsiya", title: "EAEU Conformity Declaration — ANHEL® pressure-boosting units", size: "1.33 MB", href: "/docs/pressure-boost/cert-deklaratsiya.pdf" },
       { id: "manual", title: "Operating manual — ANHEL® SPD-type pumping stations", size: "61 KB", href: "/docs/pressure-boost/manual-en.pdf" },
     ],
   },
